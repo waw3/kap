@@ -4,10 +4,10 @@
   "license": "MIT",
   "scripts": {
     "test": "xo",
-    "build": "npm run test && gulp build",
-    "dev": "gulp dev",
+    "build": "node init && npm run test && gulp build",
+    "dev": "node init && gulp dev",
     "app": "electron app",
-    "start": "npm run app",
+    "start": "node init && npm run app",
     "dist": "npm run build && build",
     "pack": "npm run build && build --dir",
     "postinstall": "install-app-deps && npm run ffmpeg && npm run electron",
