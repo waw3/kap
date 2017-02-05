@@ -4,10 +4,10 @@
   "license": "MIT",
   "scripts": {
     "test": "xo",
-    "build": "npm run test && webpack",
-    "dev": "webpack --watch",
+    "build": "node init && npm run test && webpack",
+    "dev": "node init && webpack --watch",
     "app": "electron app/dist/main.js",
-    "start": "npm run app",
+    "start": "node init && npm run app",
     "dist": "npm run build && build",
     "pack": "npm run build && build --dir",
     "postinstall": "install-app-deps && npm run ffmpeg && npm run electron",
@@ -61,7 +61,8 @@
       "import/no-extraneous-dependencies": 0,
       "import/named": 0,
       "import/default": 0,
-      "unicorn/filename-case": 0
+      "unicorn/filename-case": 0,
+      "import/no-unresolved": 0
     },
     "ignores": [
       "app/dist/**"
